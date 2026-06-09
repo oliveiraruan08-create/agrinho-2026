@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFly - Drones Inteligentes para o Agronegócio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="sr-only-focusable">Pular para o conteúdo principal</a>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">AgroFly</div>
+            
+            <div class="accessibility-toolbar" role="toolbar" aria-label="Ferramentas de Acessibilidade">
+                <button id="btn-contrast" aria-label="Alternar Alto Contraste">🌓 Alto Contraste</button>
+                <button id="btn-font-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+                <button id="btn-font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+            </div>
+
+            <nav aria-label="Navegação Principal">
+                <ul class="nav-links">
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#solucoes">Soluções</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+
+        <section class="hero-section" aria-labelledby="hero-title">
+            <div class="hero-content reveal">
+                <h1 id="hero-title">O Futuro da sua Lavoura Monitorado do Céu</h1>
+                <p>Maximize sua produtividade e reduza custos com o uso de drones agrícolas de alta precisão.</p>
+                <a href="#solucoes" class="btn-primary">Conhecer Soluções</a>
+            </div>
+        </section>
+
+        <section id="beneficios" class="section-padding reveal" aria-labelledby="beneficios-title">
+            <h2 id="beneficios-title" class="text-center">Por que usar Drones?</h2>
+            
+            <div class="carousel-container">
+                <div class="carousel-track" id="carousel-track" role="region" aria-live="polite" aria-label="Carrossel de Benefícios">
+                    </div>
+                <div class="carousel-controls">
+                    <button id="prev-slide" aria-label="Slide anterior">Anterior</button>
+                    <button id="next-slide" aria-label="Próximo slide">Próximo</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="solucoes" class="section-padding bg-light reveal" aria-labelledby="solucoes-title">
+            <h2 id="solucoes-title" class="text-center">Nossas Soluções Tecnológicas</h2>
+            <div class="grid-container" id="cards-container">
+                </div>
+        </section>
+
+        <section id="faq" class="section-padding reveal" aria-labelledby="faq-title">
+            <h2 id="faq-title" class="text-center">Perguntas Frequentes</h2>
+            <div class="accordion-container" id="faq-container">
+                
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false" aria-controls="faq-1">
+                        <span>Como os drones ajudam na economia de insumos?</span>
+                        <span class="icon" aria-hidden="true">+</span>
+                    </button>
+                    <div id="faq-1" class="accordion-content" hidden>
+                        <p>Através do mapeamento multiespectral, identificamos áreas exatas que precisam de defensivos ou fertilizantes, evitando a aplicação em toda a lavoura de forma desnecessária.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false" aria-controls="faq-2">
+                        <span>É preciso autorização para voar nas fazendas?</span>
+                        <span class="icon" aria-hidden="true">+</span>
+                    </button>
+                    <div id="faq-2" class="accordion-content" hidden>
+                        <p>Sim, todos os voos de drones comerciais devem seguir as normas da ANAC e do DECEA. Nossa equipe entrega todos os equipamentos devidamente homologados.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 AgroFly. Todos os direitos reservados. Focado em acessibilidade digital.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
